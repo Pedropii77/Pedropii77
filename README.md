@@ -32,10 +32,6 @@ Estudante de Técnico em Informática para Internet na ETEC, com foco em desenvo
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="./tecnologias.svg" alt="Tecnologias" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,py,php,mysql,java,androidstudio,git,github,vscode" />
 </p>
 
