@@ -4,17 +4,11 @@
   <b>Estudante de Técnico em Informática para Internet • Desenvolvimento Web</b>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ETEC-Técnico%20em%20Informática%20para%20Internet-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Instituto%20Percorre-Desenvolvimento%20Web%20(concluído)-brightgreen?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Em%20busca%20de%20oportunidade-orange?style=flat-square" />
-</p>
-
 ---
 
 ## 💻 Sobre mim
 
-Estudante de Técnico em Informática para Internet na ETEC, com foco em desenvolvimento web. Concluí o curso de Desenvolvimento Web do Instituto Percorre, onde construí projetos com HTML, CSS e JavaScript e tive contato com Git e GitHub. Também estudo back-end com PHP e MySQL e tenho base em Python. Tenho forte afinidade com matemática, com três participações no Programa de Iniciação Científica (PIC/OBMEP) do IMPA. Busco minha primeira oportunidade na área de TI para aprender na prática e evoluir como desenvolvedor.
+Estudante de Técnico em Informática para Internet na ETEC, com foco em desenvolvimento web. Concluí o curso de Desenvolvimento Web do Instituto Percorre, onde construí projetos com HTML, CSS e JavaScript e tive contato com Git e GitHub. Também estudo back-end com PHP e MySQL e tenho base em Python. Tenho forte afinidade com matemática, com participações no Programa de Iniciação Científica (PIC/OBMEP) do IMPA. Busco minha primeira oportunidade na área de TI para aprender na prática e evoluir como desenvolvedor.
 
 ---
 
@@ -36,6 +30,10 @@ Estudante de Técnico em Informática para Internet na ETEC, com foco em desenvo
 ---
 
 ## 🛠️ Tecnologias
+
+<p align="center">
+  <img src="./tecnologias.svg" alt="Tecnologias" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,py,php,mysql,java,androidstudio,git,github,vscode" />
