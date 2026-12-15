@@ -4,39 +4,52 @@
   <b>Estudante de Técnico em Informática para Internet • Desenvolvimento Web</b>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/ETEC-Técnico%20em%20Informática%20para%20Internet-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/Instituto%20Percorre-Desenvolvimento%20Web%20(concluído)-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Em%20busca%20de%20oportunidade-orange?style=flat-square" />
+</p>
+
 ---
 
 ## 💻 Sobre mim
 
-Estudante de Técnico em Informática para Internet na ETEC, com foco em desenvolvimento web. Desenvolvo páginas com HTML, CSS e JavaScript e estou aprendendo back-end com PHP e MySQL. Também tenho base em programação com Python. Buscando minha primeira oportunidade na área de TI para aprender na prática e evoluir como desenvolvedor.
+Estudante de Técnico em Informática para Internet na ETEC, com foco em desenvolvimento web. Concluí o curso de Desenvolvimento Web do Instituto Percorre, onde construí projetos com HTML, CSS e JavaScript e tive contato com Git e GitHub. Também estudo back-end com PHP e MySQL e tenho base em Python. Tenho forte afinidade com matemática, com três participações no Programa de Iniciação Científica (PIC/OBMEP) do IMPA. Busco minha primeira oportunidade na área de TI para aprender na prática e evoluir como desenvolvedor.
 
 ---
 
-## 🚀 Atualmente
+## 🚀 Projetos
 
-- 💻 Desenvolvendo meu portfólio com HTML, CSS e JavaScript
-- 🌐 Criando o site da Lupita, meu TCC no Instituto Percorre
-- 📚 Estudando JavaScript e PHP com MySQL
-- 🎯 Em busca de oportunidades para crescer na área de TI
+| Projeto | Descrição | Tecnologias | Link |
+|---|---|---|---|
+| 🧑‍💻 **Portfólio pessoal** | Meu portfólio com apresentação, skills, cursos e contato. | HTML, CSS, JavaScript | [Repositório](https://github.com/Pedropii77/Portfolio-Percorre-202602) |
+| 🐝 **TCC • Apis + Site da Lupita** | Consultoria online que cria sites para empresas, com o site da Lupita (Instituto Percorre) como exemplo de cliente. Apresentado em grupo, com protótipo, QR code e análise SWOT. | HTML, CSS, JavaScript | [Repositório](https://github.com/Pedropii77/TCC-Apis-Percorre-202602) |
+| 📚 **Aulas do Percorre** | Todo o conteúdo do curso de Desenvolvimento Web organizado por pastas. | HTML, CSS, JavaScript, Bootstrap | [Repositório](https://github.com/Pedropii77/Aulas-Percorre-202602) |
+
+---
+
+## 🎓 Formação
+
+- 🏫 **Técnico em Informática para Internet** — ETEC *(2025 ~ 2027)*
+- 🌱 **Desenvolvimento Web** — Instituto Percorre *(concluído em 2026)*
 
 ---
 
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,php,mysql,androidstudio,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,py,php,mysql,java,androidstudio,git,github,vscode" />
 </p>
 
 ---
 
 ## 📖 Atualmente estudando
 
-- HTML e CSS
-- JavaScript
-- PHP e MySQL
+- JavaScript avançado
+- PHP e MySQL (back-end)
 - Python
-- Começando Java
- 
+- Java iniciante
+
 ---
 
 ## 📊 Contribuições
