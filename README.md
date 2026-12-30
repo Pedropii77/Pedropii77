@@ -8,7 +8,7 @@
 
 ## 💻 Sobre mim
 
-Estudante de Técnico em Informática para Internet na ETEC, com foco em desenvolvimento web. Concluí o curso de Desenvolvimento Web do Instituto Percorre, onde construí projetos com HTML, CSS e JavaScript e tive contato com Git e GitHub. Também estudo back-end com PHP e MySQL e tenho base em Python. Tenho forte afinidade com matemática, com participações no Programa de Iniciação Científica (PIC/OBMEP) do IMPA. Busco minha primeira oportunidade na área de TI para aprender na prática e evoluir como desenvolvedor.
+Estudante de Técnico em Informática para Internet na ETEC, com foco em desenvolvimento web. Concluí o curso de Desenvolvimento Web do Instituto Percorre, onde construí projetos com HTML, CSS e JavaScript e tive contato com Git e GitHub. Também estudo back-end com PHP e MySQL e tenho base em Python. Busco minha primeira oportunidade na área de TI para aprender na prática e evoluir como desenvolvedor.
 
 ---
 
